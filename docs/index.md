@@ -680,9 +680,14 @@ curl -sfL https://get.k3s.io | INSTALL_K3S_EXEC="--node-ip=192.168.56.110 --flan
 
 ## Essential CLI Commands
 
-Just because our the YAML files will be doing all the heavy work, that doesn’t mean we can get by without any CLI commands. Here are select sets of CLI commands that you will-or at least should-be running at least once or twice for this project.
+Just because the YAML files we will be creating will be doing all the heavy work, that doesn’t mean we can get by without any CLI commands. Here are select sets of CLI commands that you will-or at least should-be running at least once or twice for this project.
 
-Note that these commands need to be run within the server machine where K3s is installed.
+Note that these commands need to be run **within the server machine** where K3s is installed.
+
+```bash
+# Since there is only one VM, there is no need to specify VM name
+vagrant ssh
+```
 
 Information on how Kubernetes works:
 
