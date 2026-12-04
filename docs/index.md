@@ -827,7 +827,11 @@ matchExpressions:
   operator: In # Operator: "In", "NotIn", "Exists", "DoesNotExist"
   values:
   - my-app
+```
 
+It is also stated that “An empty label selector matches all objects.” and “A null label selector matches no objects.” I, however, find this quite confusing, since `selector` is a required field that requires a value, when are they null?
+
+```yaml
 # An empty selector
 
 selector: {}
@@ -838,7 +842,7 @@ selector:
   matchLabels: {}
 ```
 
-It is also stated that “An empty label selector matches all objects.” and “A null label selector matches no objects.” I, however, find this quite confusing, since `selector` is a required field that requires a value, when are they null?
+After filling in `selector`, this is what we have:
 
 ```yaml
 # p2/confs/app1-deployment.yaml
