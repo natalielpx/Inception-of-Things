@@ -722,6 +722,22 @@ kubectl config view
 kubectl get services
 ```
 
+Troubleshooting:
+
+1. Lacks permission, `sudo` privileges needed
+
+```bash
+kubectl api-resources
+WARN[0000] Unable to read /etc/rancher/k3s/k3s.yaml, please start server with --write-kubeconfig-mode or --write-kubeconfig-group to modify kube config permissions
+```
+2. Connection refused, try destroying the VMs in `p1/`
+
+```bash
+sudo kubectl api-resources
+E1204 17:20:59.455517    5803 memcache.go:381] "Couldn't get current server API group list" err="Get \"https://127.0.0.1:6443/api?timeout=32s\": dial tcp 127.0.0.1:6443: connect: connection refused"
+The connection to the server 127.0.0.1:6443 was refused - did you specify the right host or port?
+```
+
 ---
 
 ## Manifests
