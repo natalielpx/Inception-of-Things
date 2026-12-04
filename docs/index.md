@@ -342,7 +342,7 @@ Vagrant is a command-line tool that works with virtualization software (like **V
 
 - Create lightweight, disposable development environments
 - Share consistent setups across the team
-- Automate provisioning (installing packages, configuring services, etc.)
+- mate provisioning (installing packages, configuring services, etc.)
 
 ### Vagrantfiles
 
@@ -934,7 +934,7 @@ spec:
           image: traefik/whoami
 ```
 
-Traefik is a reverse proxy, just like NGINX, except it was built specifically with cloud-infrastructure and automisation in mind. This makes it a natural choice for many kubernetes orchestrated projects.
+Traefik is a reverse proxy, just like NGINX, except it was built specifically with cloud-infrastructure and automation in mind. This makes it a natural choice for many kubernetes orchestrated projects.
 
 [`traefik/whoami`](https://github.com/traefik/whoami) is a super tiny docker image that returns whoami information, much smaller than `hello-kubernetes`, which is the example provided in the subject. Use whichever you please.
 
@@ -1238,7 +1238,7 @@ $ curl -H "HOST:app2.com" 192.168.56.110
 $ curl -H "HOST:nlam.com" 192.168.56.110
 ```
 
-## Configuration Automisation
+## Configuration Automation
 
 **Launch Script**
 
@@ -1817,7 +1817,7 @@ http://gitlab-webservice-default.gitlab.svc:8181/<group>/<project>.git
 
 ---
 
-I created two Ansible playbooks to automatise everything.
+I created two Ansible playbooks to automate everything.
 
 `provision.yml`
 
