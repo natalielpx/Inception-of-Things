@@ -1477,11 +1477,17 @@ Application manifest files
 
 <https://argo-cd.readthedocs.io/en/stable/operator-manual/declarative-setup/#applications>
 
+After writing the manifest, let's apply the resource:
+
 ```bash
 kubectl apply -f application.yaml
 ```
 
+We can of course obtain useful information on our application:
+
 ```bash
+# Here my application is called p3-application
+# Enter whatever name you assigned to metadata.name
 kubectl describe application p3-application -n argocd
 ```
 
